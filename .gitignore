@@ -1,0 +1,13 @@
+# Python and Matplotlib
+.venv/
+__pycache__/
+.mplconfig/
+
+# macOS metadata
+.DS_Store
+
+# Experiment and analysis outputs
+/results/
+/figures/
+/report/
+/zero-gpu-report*.tar.gz
